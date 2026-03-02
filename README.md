@@ -44,7 +44,8 @@ python3 app.py
 ```
 
 ## Notes
-
+- Algorithm adapted from: Sobolev, Y. I., Dong, R., Tlusty, T., Eckmann, J.-P., Granick, S., & Grzybowski, B. A. (2023). [*Solid-body trajectoids shaped to roll along desired pathways*](https://doi.org/10.1038/s41586-023-06306-y). *Nature*, 620(7973), 310–315.
+- Reference implementation: [yaroslavsobolev/trajectoids](https://github.com/yaroslavsobolev/trajectoids)
 - The app uses the core Trajectoids rolling-rotation path mapping logic to derive cut constraints from your trajectory.
 - The embedded 3D viewport uses `pyqtgraph` + OpenGL for GPU-accelerated interaction.
 - If OpenGL dependencies are unavailable, it falls back to a Matplotlib CPU viewer.
